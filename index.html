@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN" id="top">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>曼波大王（小安）· 作品集 Vol.2</title>
+  <meta name="description" content="曼波大王的第二版个人作品集：西安科技大学安全工程本科生，机械与 3D 爱好者，正在学习 Blender 动画与场景模型制作。">
+  <meta name="theme-color" content="#0c0c0e">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- 让入场动画只在 JS 可用时生效，脚本失效时内容仍然可见 -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- ==================== 顶部导航 ==================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- ✏️ 修改：校徽是 assets/xust-emblem.png，名字在顶部、首屏、页脚多处 -->
+      <a class="brand" href="#top" aria-label="回到首页">
+        <img class="brand__logo" src="assets/xust-emblem.png" alt="西安科技大学校徽" width="304" height="305">
+        <span class="brand__name">曼波大王<span class="brand__dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#works">作品</a>
+        <a href="#learning">正在学习</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ==================== 首屏 ==================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="hero__eyebrow reveal">
+            <i class="status-dot" aria-hidden="true"></i>
+            PORTFOLIO VOL. 02 — <span data-year>2026</span>
+          </p>
+
+          <!-- ✏️ 修改：首屏大标题 -->
+          <h1 class="hero__title reveal" id="hero-title">
+            把想法，<br>做成<span class="hero__hl">看得见</span><br>的东西。
+          </h1>
+
+          <!-- ✏️ 修改：名字和称呼 -->
+          <p class="hero__who reveal">我是 <strong>曼波大王</strong>，<span>也可以叫我小安。</span></p>
+
+          <!-- ✏️ 修改：一句话介绍 -->
+          <p class="hero__lead reveal">
+            西安科技大学安全工程本科生。安全工程是我的专业，机械是我的兴趣，3D 和动画是我正在探索的新方向。
+          </p>
+
+          <div class="hero__actions reveal">
+            <a class="btn btn--lime" href="#works">看作品 <span aria-hidden="true">↘</span></a>
+            <a class="btn btn--ghost" href="#contact">联系我</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <!-- ✏️ 修改：头像 assets/avatar.jpg，建议正方形 -->
+          <figure class="hero__portrait">
+            <img src="assets/avatar.jpg" alt="曼波大王的头像" width="940" height="940">
+            <figcaption class="hero__plate">
+              <span class="hero__plate-label">SAFETY ENGINEERING / 安全工程</span>
+              <span class="hero__plate-name">曼波大王 <em>/ 小安</em></span>
+            </figcaption>
+          </figure>
+
+          <!-- ✏️ 修改：校徽和身份标签 -->
+          <div class="hero__badge">
+            <img src="assets/xust-emblem.png" alt="" width="304" height="305">
+            <span>西安科技大学<br><strong>安全工程</strong>本科生</span>
+          </div>
+
+          <div class="hero__sticker" aria-hidden="true">NOW<br><strong>BLENDER</strong></div>
+        </div>
+      </div>
+
+      <!-- 跑马灯文字 -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span>SAFETY ENGINEERING</span><i>✦</i>
+            <span>MECHANICAL</span><i>✦</i>
+            <span>SMART CAR</span><i>✦</i>
+            <span>BLENDER</span><i>✦</i>
+            <span>3D &amp; ANIMATION</span><i>✦</i>
+            <span>场景模型</span><i>✦</i>
+          </div>
+          <div class="marquee__group">
+            <span>SAFETY ENGINEERING</span><i>✦</i>
+            <span>MECHANICAL</span><i>✦</i>
+            <span>SMART CAR</span><i>✦</i>
+            <span>BLENDER</span><i>✦</i>
+            <span>3D &amp; ANIMATION</span><i>✦</i>
+            <span>场景模型</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 关于 ==================== -->
+    <section class="section section--about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>01</span> ABOUT / 关于我</p>
+          <h2 class="section-title" id="about-title">先认识一下。</h2>
+          <p class="section-desc">安全工程是我的专业，动手做东西是我的习惯。</p>
+        </header>
+
+        <div class="about-grid">
+
+          <article class="panel panel--bio reveal">
+            <p class="panel__eyebrow">HELLO / 你好</p>
+            <!-- ✏️ 修改：名字、称呼和简介 -->
+            <h3 class="panel__title">曼波大王，<br>也可以叫我小安。</h3>
+            <p class="panel__text">
+              我来自西安科技大学安全工程专业，目前是一名本科生。安全工程是我的专业，机械是我的兴趣，3D 和动画是正在探索的新方向。
+            </p>
+            <blockquote class="quote">“不断的练习，才能成就更好的自己。”</blockquote>
+            <!-- ✏️ 修改：标签，按需增删 -->
+            <ul class="tags" aria-label="兴趣与方向">
+              <li>机械设计</li>
+              <li>SolidWorks</li>
+              <li>智能车</li>
+              <li>机械创新</li>
+              <li>Blender</li>
+              <li>动画</li>
+              <li>场景模型制作</li>
+              <li>动手实践</li>
+              <li>团队协作</li>
+            </ul>
+          </article>
+
+          <article class="panel panel--school reveal">
+            <p class="panel__eyebrow">MY MAJOR / 我的专业</p>
+            <div class="school-card">
+              <!-- ✏️ 修改：完整校徽 assets/xust-logo.jpg -->
+              <img class="school-logo" src="assets/xust-logo.jpg" alt="西安科技大学校徽" width="703" height="521" loading="lazy">
+              <div class="school-card__text">
+                <h3 class="panel__title panel__title--md">安全工程</h3>
+                <p class="panel__text">西安科技大学 · 本科在读</p>
+                <p class="panel__fine">Safety Engineering</p>
+              </div>
+            </div>
+          </article>
+
+          <div class="journey reveal">
+            <p class="panel__eyebrow">JOURNEY / 一路走来</p>
+            <!-- ✏️ 修改：三条经历；要加/删就复制或删除一个 <li class="journey__item"> -->
+            <ol class="journey__list">
+              <li class="journey__item">
+                <span class="journey__year">大一</span>
+                <h3 class="journey__title">打基础</h3>
+                <p class="journey__text">学习 SolidWorks，为机械方向打下基础。</p>
+              </li>
+              <li class="journey__item">
+                <span class="journey__year">大二</span>
+                <h3 class="journey__title">上赛场</h3>
+                <p class="journey__text">和实验室同学一起参加全国大学生智能汽车竞赛（西部赛区二等奖）与全国大学生机械创新比赛。</p>
+              </li>
+              <li class="journey__item journey__item--now">
+                <span class="journey__year">大三</span>
+                <h3 class="journey__title">正在学</h3>
+                <p class="journey__text">学习 Blender 动画、场景模型制作。</p>
+              </li>
+            </ol>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 作品 ==================== -->
+    <section class="section section--works" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>02</span> SELECTED WORK / 作品</p>
+          <h2 class="section-title" id="works-title">动手做过的。</h2>
+          <p class="section-desc">参加过的比赛作品，点开可以看比赛合影和模型 / 装置。</p>
+        </header>
+
+        <div class="works-grid">
+
+          <!--
+            ✏️ 作品卡片怎么改：
+            - 卡片可见文字：work__meta、work__title、work__desc、work__award
+            - data-title / data-meta / data-desc / data-tags / data-link 对应弹窗
+            - data-images：弹窗里的图片，多张用英文逗号隔开；第一张要和卡片 <img src> 一致
+            - 点击「查看详情」打开弹窗，图多时卡片右上角自动显示「N 张图」
+          -->
+          <article class="work reveal"
+            data-title="智能车"
+            data-meta="全国大学生智能汽车竞赛 · 大二"
+            data-desc="大二期间，我和实验室的同学一起参加全国大学生智能汽车竞赛。这是我们的参赛合影和智能车模型，最终在西部赛区获得二等奖。"
+            data-tags="智能车,机械设计,团队协作"
+            data-images="assets/smart-car-award.jpg,assets/smart-car.jpg"
+            data-link="">
+            <div class="work__media">
+              <img src="assets/smart-car-award.jpg" alt="智能车参赛团队在第二十一届全国大学生智能汽车竞赛前的合影" width="1440" height="1080" loading="lazy">
+              <span class="work__no" aria-hidden="true">01</span>
+            </div>
+            <div class="work__body">
+              <p class="work__meta">全国大学生智能汽车竞赛 · 大二</p>
+              <h3 class="work__title">智能车</h3>
+              <p class="work__desc">大二时和实验室同学一起参加全国大学生智能汽车竞赛，获得西部赛区二等奖。</p>
+              <div class="work__footer">
+                <span class="work__award">西部赛区二等奖</span>
+                <button class="work__hit" type="button" aria-label="查看作品：智能车">查看详情 <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work reveal"
+            data-title="机械创新比赛作品"
+            data-meta="全国大学生机械创新比赛 · 大二"
+            data-desc="大二期间，我和实验室的同学一起参加全国大学生机械创新比赛。这是我们的参赛合影和作品装置。"
+            data-tags="机械创新,团队协作"
+            data-images="assets/mechanical-innovation-award.jpg,assets/mechanical-innovation.jpg"
+            data-link="">
+            <div class="work__media">
+              <img src="assets/mechanical-innovation-award.jpg" alt="机械创新比赛参赛团队合影" width="1440" height="1080" loading="lazy">
+              <span class="work__no" aria-hidden="true">02</span>
+            </div>
+            <div class="work__body">
+              <p class="work__meta">全国大学生机械创新比赛 · 大二</p>
+              <h3 class="work__title">机械创新比赛作品</h3>
+              <p class="work__desc">大二时和实验室同学一起参加全国大学生机械创新比赛，这是我们的作品装置和参赛合影。</p>
+              <div class="work__footer">
+                <button class="work__hit" type="button" aria-label="查看作品：机械创新比赛作品">查看详情 <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 正在学习 ==================== -->
+    <section class="section section--learning" id="learning" aria-labelledby="learning-title">
+      <div class="container learning">
+        <div class="learning__copy">
+          <p class="eyebrow reveal"><span>03</span> NOW / 正在学习</p>
+          <h2 class="section-title reveal" id="learning-title">Blender 动画，<br>和场景模型制作。</h2>
+          <!-- ✏️ 修改：正在学习的内容 -->
+          <p class="learning__lead reveal">
+            现在大三，我在学习 Blender 动画、场景模型制作，还在一点点练习的阶段。等做出满意的作品，会陆续放到这个网站里。
+          </p>
+          <ul class="chips reveal" aria-label="正在学习的内容">
+            <li>Blender</li>
+            <li>动画</li>
+            <li>场景模型</li>
+            <li class="chips__status"><i aria-hidden="true"></i>学习中</li>
+          </ul>
+          <a class="text-link reveal" href="#works">先看看比赛作品 <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="learning__art reveal" aria-hidden="true">
+          <div class="learning__halo"></div>
+          <div class="learning__orbit"></div>
+          <div class="cube">
+            <span class="cube__face cube__face--front"></span>
+            <span class="cube__face cube__face--back"></span>
+            <span class="cube__face cube__face--right"></span>
+            <span class="cube__face cube__face--left"></span>
+            <span class="cube__face cube__face--top"></span>
+            <span class="cube__face cube__face--bottom"></span>
+          </div>
+          <span class="learning__caption">BLENDER · SCENE · ANIMATION</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 联系 ==================== -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__asterisk" aria-hidden="true">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round">
+          <line x1="50" y1="8" x2="50" y2="92"/>
+          <line x1="8" y1="50" x2="92" y2="50"/>
+          <line x1="20.3" y1="20.3" x2="79.7" y2="79.7"/>
+          <line x1="79.7" y1="20.3" x2="20.3" y2="79.7"/>
+          <line x1="32.9" y1="14.2" x2="67.1" y2="85.8"/>
+          <line x1="14.2" y1="32.9" x2="85.8" y2="67.1"/>
+          <line x1="67.1" y1="14.2" x2="32.9" y2="85.8"/>
+          <line x1="85.8" y1="32.9" x2="14.2" y2="67.1"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>04</span> CONTACT / 联系</p>
+          <h2 class="section-title" id="contact-title">有想法，<br>就聊聊。</h2>
+        </header>
+
+        <p class="contact__lead reveal">
+          对作品感兴趣，或者想交流机械、3D、比赛相关的话题，欢迎直接发邮件给我。
+        </p>
+
+        <div class="contact__email-row reveal">
+          <!-- ✏️ 修改：邮箱要改三处——mailto、显示文字、按钮上的 data-copy -->
+          <a class="contact__email" href="mailto:1670438493@qq.com">1670438493@qq.com</a>
+          <button class="btn btn--dark" type="button" data-copy="1670438493@qq.com" aria-label="复制邮箱地址">
+            <span data-copy-label>复制邮箱</span>
+          </button>
+        </div>
+
+        <p class="contact__note reveal">也可以叫我小安 · 西安科技大学安全工程本科生</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span data-year>2026</span> 曼波大王（小安） · PORTFOLIO VOL. 02</p>
+      <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- ==================== 作品详情弹层 ==================== -->
+  <dialog class="dialog" id="work-dialog" aria-labelledby="dialog-title">
+    <div class="dialog__inner">
+      <button class="dialog__close" type="button" aria-label="关闭详情">
+        <span aria-hidden="true">×</span>
+      </button>
+
+      <figure class="dialog__media">
+        <img id="dialog-img" src="" alt="">
+        <div class="dialog__thumbs" id="dialog-thumbs" aria-label="作品图片" hidden></div>
+      </figure>
+
+      <div class="dialog__body">
+        <p class="dialog__meta" id="dialog-meta"></p>
+        <h2 class="dialog__title" id="dialog-title"></h2>
+        <p class="dialog__desc" id="dialog-desc"></p>
+        <ul class="tags dialog__tags" id="dialog-tags"></ul>
+        <a class="dialog__link" id="dialog-link" href="#" target="_blank" rel="noopener noreferrer" hidden>
+          查看项目 <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+</body>
+</html>
